@@ -13,7 +13,7 @@ jobs:
   mirror:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Stage only the CSV
         shell: bash
@@ -29,7 +29,7 @@ jobs:
           echo "Destination: ${repo_name}/data"
 
       - name: Publish CSV (sync with deletions) to m1rr0r
-        uses: peaceiris/actions-gh-pages@v4
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
           personal_token: ${{ secrets.MIRROR_PUSH_TOKEN }}
           external_repository: NewGraphEnvironment/m1rr0r
