@@ -86,7 +86,7 @@ The `fpr` package provides functions like `fpr_import_pscis_all()` and `fpr_impo
 ## Python/Conda Environment
 
 Single unified conda environment `dff` (root `environment.yml`):
-- Supports both QGIS project creation (rfp scripts) and Mergin Maps sync
+- Supports both QGIS project creation (the `scripts/qgis/` scripts) and Mergin Maps sync
 - Includes: GDAL/fiona/rasterio CLI tools, mergin-client, bcdata
 - Create: `conda env create -f environment.yml`
 - Activate: `conda activate dff`
@@ -109,7 +109,7 @@ Created QGIS projects go to `<gis-dir>/{project_name}/` (the GIS directory is se
 
 ### SRED Documentation
 - **DONE**: ✅ Update commit-sred skill to be project/milestone aware
-- **DONE**: ✅ Create SRED issue for performance benchmarking methodology (sred-2025-2026#8)
+- **DONE**: ✅ Create SRED issue for performance benchmarking methodology
 
 <!-- BEGIN SOUL CONVENTIONS — DO NOT EDIT BELOW THIS LINE -->
 

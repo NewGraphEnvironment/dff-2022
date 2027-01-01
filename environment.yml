@@ -1,5 +1,5 @@
 # Unified conda environment for dff-2022
-# Supports both QGIS project creation (rfp scripts) and Mergin Maps sync
+# Supports both QGIS project creation (the scripts/qgis/ scripts) and Mergin Maps sync
 #
 # Create: conda env create -f environment.yml
 # Activate: conda activate dff
